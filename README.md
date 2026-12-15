@@ -1,30 +1,50 @@
-<img src="banner.svg" alt="its3li / علي" width="100%" />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./night.svg">
+    <img src="./banner.svg" alt="its3li · علي — A black cat in a red scarf watches the Nile from a Cairo rooftop." width="100%">
+  </picture>
+</p>
 
-I'm Ali, a 17-year-old developer from Egypt. I ship full-stack apps, break web apps for fun, and build open tools for the Arabic and Muslim community.
+I’m **Ali (علي)**, a full-stack developer from Egypt. I build web apps, AI tools and APIs in TypeScript and Python. A lot of my work is for people who read and write in Arabic.
 
-### Building
+The `3` in `its3li` stands for **ع**, the first letter of my name.
 
-**[Aniro](https://github.com/its3li/Aniro)**: prayer times, Quran with recitation and Tafseer, Azkar and Qibla in one Android app. Arabic-first, works offline.
-[Website](https://aniro.vercel.app) · [Download APK](https://github.com/its3li/Aniro/releases/latest)
+### Selected work <img src="./folder.svg" alt="" width="22">
 
-**[Salaf AI](https://github.com/its3li/Salaf-AI)**: an AI research assistant for Islamic questions that checks its hadith and scholar citations before it answers.
-[Try it](https://salaf-ai.vercel.app)
+**[Quran Word Timings](https://github.com/its3li/quran-word-timings)** · [Listen along](https://its3li.github.io/quran-word-timings/)<br>I timed Muhammad Al-Luhaidan’s recitation so a reader can highlight each word as he says it. The timings cover all 114 surahs and are free to use under CC0.
 
-**[Quran Word Timings](https://github.com/its3li/quran-word-timings)**: word-by-word timestamps for full Quran recitations, 77k+ words, free to use (CC0).
-[Live demo](https://its3li.github.io/quran-word-timings/)
+<details>
+<summary>Why does the highlight sometimes go backwards?</summary>
 
-**[Pith](https://github.com/its3li/pith)**: hit a hotkey, talk, and clean text is pasted into whatever app you're in. Windows, powered by Groq Whisper.
-[Download](https://github.com/its3li/pith/releases/latest)
+In [Al-Mulk, verse 8](https://github.com/its3li/quran-word-timings/blob/main/data/muhammad-al-luhaidan/timings/067.json), the reciter says words 9 and 10 twice. The model heard them once. I could hear the second pair right where the timestamps had a gap.
 
-### Before
+I ran the gap through the model on its own and let it jump back in the text. Here’s the sequence the reader follows now.
 
-Co-founded **GlideAPI** and ran it as CEO and CTO: one API for many AI models, with prepaid credits and per-token billing. It shut down in 2026.
-Also made [Imagio](https://github.com/its3li/Imagio), an AI image generator (archived).
+`8 → 9 → 10 → 9 → 10 → 11`
 
-### Stack
+I checked every repeat in Al-Baqarah by ear. Each mistake I found became a test for the next run.
 
-TypeScript · React · Next.js · Vite · Tailwind · Node.js · Python · Supabase · Firebase · Capacitor · Vercel
+</details>
 
-### Reach me
+**[Aniro](https://github.com/its3li/Aniro)** · [Website](https://aniro.vercel.app) · [Android download](https://github.com/its3li/Aniro/releases/latest)<br>An Arabic-first Android app for prayer times, Quran reading and recitation. I built the reader in React and the home screen widgets in native Android code.
 
-[LinkedIn](https://linkedin.com/in/its3li) · [Email](mailto:its.3li.03@gmail.com)
+**[Salaf AI](https://github.com/its3li/Salaf-AI)** · [Try it](https://salaf-ai.vercel.app)<br>An Islamic research assistant that can check a scholar’s own site before quoting them. [@955840tough](https://github.com/its3li/Salaf-AI/pull/7) helped fix early streaming and deployment issues.
+
+**[Pith](https://github.com/its3li/pith)** · [Windows download](https://github.com/its3li/pith/releases/latest)<br>Say “Let’s meet on Tuesday, actually, Thursday.” Pith types “Let’s meet on Thursday.” Switch windows while it’s processing and the text goes to your clipboard instead.
+
+<details>
+<summary>Earlier projects and open source</summary>
+
+I co-founded **GlideAPI**. I also built and ran **[Subaxis](https://github.com/its3li/Salaf-AI/pull/15)**. They were separate AI API services. Both have since shut down.
+
+I used Pollinations to build [Imagio](https://github.com/its3li/Imagio), an Arabic and English image generator I’ve since archived. The Pollinations team also merged my fixes for [spreadsheet exports](https://github.com/pollinations/pollinations/pull/11641) and [chat links](https://github.com/pollinations/pollinations/pull/11642).
+
+</details>
+
+---
+
+<img align="right" src="./desk.png" width="100" alt="A cat napping on a monitor with an envelope on the screen.">
+
+### Let’s talk
+
+[its.3li.03@gmail.com](mailto:its.3li.03@gmail.com) · [LinkedIn](https://linkedin.com/in/its3li)
